@@ -1,0 +1,9 @@
+local player = game.Players.LocalPlayer
+local character = player.Character
+
+if character then
+    local humanoidRootPart = character:FindFirstChild("HumanoidRootPart")
+    if humanoidRootPart then
+        humanoidRootPart.CFrame = CFrame.new(100.31623840332031, 167.70230102539062, -157.2213897705078)
+    end
+end
